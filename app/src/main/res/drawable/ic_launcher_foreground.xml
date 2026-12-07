@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- nadwozie -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M32,60 L35,49 Q37,44 42,44 L66,44 Q71,44 73,49 L76,60 Q78,61 78,64 L78,70 L30,70 L30,64 Q30,61 32,60 Z" />
+    <!-- szyby -->
+    <path android:fillColor="#FF1C3A5E"
+        android:pathData="M38,58 L40,50 Q41,48 43,48 L52,48 L52,58 Z M56,48 L65,48 Q67,48 68,50 L70,58 L56,58 Z" />
+    <!-- koła -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M34,70 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M64,70 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>
